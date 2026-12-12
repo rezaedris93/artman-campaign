@@ -1,0 +1,136 @@
+<!doctype html><html lang="fa"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>کمپین اکتان آرتمن</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* layout: header, blue sold hero beside stock, two trend charts (daily, today by hour) */
+:root{--bg:#f0f7ff;--card:#fff;--ink:#101828;--ink2:#5b6474;--line:#dbe8f6;--acc:#008fff;--acc-d:#0866b5;--big:#0866b5;--ok:#12b76a;--warn:#b54708;--grid:#e9f0f8;--on-acc:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#121b2b;--ink:#eef3fa;--ink2:#9aa7ba;--line:#1f2b3e;--acc:#3aa7ff;--acc-d:#0866b5;--big:#3aa7ff;--warn:#f79009;--grid:#1c283b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#121b2b;--ink:#eef3fa;--ink2:#9aa7ba;--line:#1f2b3e;--acc:#3aa7ff;--acc-d:#0866b5;--big:#3aa7ff;--warn:#f79009;--grid:#1c283b;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:17px/1.7 Vazirmatn,Tahoma,sans-serif;direction:rtl;padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand h1{margin:0;font-size:30px;font-weight:800;text-wrap:balance}
+.brand p{margin:0;color:var(--ink2);font-size:15px}
+.stamp{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ok)}
+.stamp.old .dot{background:var(--warn)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 26px;min-width:0}
+.top{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.hero{background:linear-gradient(135deg,var(--acc),var(--acc-d));color:var(--on-acc);border:0}
+.lbl{font-size:17px;font-weight:600}
+.hero .lbl{opacity:.92}
+.hero b{display:block;font-size:100px;font-weight:800;line-height:1.15}
+.chip{display:inline-block;margin-top:6px;padding:4px 14px;border-radius:99px;background:rgba(255,255,255,.2);font-size:15px;font-weight:600}
+.prog{margin-top:22px}
+.track{height:14px;border-radius:99px;background:rgba(255,255,255,.25);overflow:hidden}
+.fill{height:100%;width:0;border-radius:99px;background:var(--on-acc)}
+.cap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;margin-top:6px;opacity:.95}
+.k{display:flex;flex-direction:column;justify-content:center}
+.k .lbl,.k p{color:var(--ink2)}
+.k b{display:block;font-size:64px;font-weight:800;line-height:1.3;color:var(--big)}
+.k p{margin:0;font-size:14px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.chart h2{margin:0;font-size:18px;font-weight:800}
+.chart .sub{margin:0 0 10px;color:var(--ink2);font-size:14px}
+.chart svg{width:100%;height:auto;display:block;direction:ltr}
+.chart text{direction:rtl;unicode-bidi:plaintext;font-family:Vazirmatn,Tahoma,sans-serif;fill:var(--ink2);font-size:13px}
+.chart text.v{fill:var(--ink);font-weight:800;font-size:14px}
+.chart .gl{stroke:var(--grid);stroke-width:1;fill:none}
+.chart .ln{fill:none;stroke:var(--acc);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.chart .ar{fill:var(--acc);opacity:.12}
+.chart circle{fill:var(--card);stroke:var(--acc);stroke-width:3}
+.chart circle.pk{fill:var(--acc)}
+.codes h2{margin:0;font-size:18px;font-weight:800}
+.codes .sub{margin:0 0 14px;color:var(--ink2);font-size:14px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.cday{border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-width:0}
+.cday .t{font-weight:800;font-size:16px}
+.cday .big{font-size:34px;font-weight:800;color:var(--acc);line-height:1.4}
+.cday .big small{font-size:15px;color:var(--ink2);font-weight:600}
+.cbar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 10px}
+.cbar i{display:block;height:100%;background:var(--acc);border-radius:99px}
+.cday ul{list-style:none;margin:0;padding:0;font-size:14px;color:var(--ink2)}
+.cday li{display:flex;justify-content:space-between;gap:8px;padding:2px 0;font-variant-numeric:tabular-nums}
+.cnote{margin:12px 0 0;color:var(--ink2);font-size:13px}
+footer{text-align:center;color:var(--ink2);font-size:13px}
+@media(max-width:860px){.top,.charts{grid-template-columns:minmax(0,1fr)}.hero b{font-size:72px}.k b{font-size:48px}.brand h1{font-size:24px}}
+</style>
+<div class="wrap">
+<header>
+  <div class="brand"><h1>کمپین اکتان آرتمن</h1><p>Artman Nitro Base 300 ml · ازکی‌سرویس</p></div>
+  <span class="stamp" id="stamp"><span class="dot"></span><span id="stampt"></span></span>
+</header>
+<div class="top">
+  <section class="card hero">
+    <div class="lbl">تعداد فروخته‌شده</div>
+    <b id="sold"></b>
+    <div class="prog"><div class="track"><div class="fill" id="fill"></div></div>
+      <div class="cap"><span id="pct"></span><span id="total"></span></div></div>
+  </section>
+  <section class="card k"><div class="lbl">موجودی قابل فروش</div><b id="stock"></b><p>عدد</p></section>
+</div>
+<div class="charts">
+  <section class="card chart"><h2>فروش روزانه</h2><p class="sub">تعداد فروش هر روز از شروع کمپین (روز اول از ساعت ۱۲)</p><div id="daily"></div></section>
+  <section class="card chart"><h2 id="htitle">فروش ساعتی امروز</h2><p class="sub" id="hsub"></p><div id="hourly"></div></section>
+</div>
+<section class="card codes"><h2>استفاده از کدهای ارسالی</h2><p class="sub">هر کارت یک روز ارسال کد است: چند کد فرستاده شد، چند تا استفاده شد و هر کدام در چه روزی</p><div class="cgrid" id="cgrid"></div><p class="cnote" id="cnote"></p></section>
+<footer id="foot"></footer>
+</div>
+<script>
+const D={"at":"2026-12-09 18:14:51","sold":3315,"sold10":0,"stock":1094,"reserved":4,"daily":[{"d":"2026-11-22","n":502},{"d":"2026-11-23","n":1038},{"d":"2026-11-24","n":1095},{"d":"2026-11-25","n":347},{"d":"2026-11-26","n":70},{"d":"2026-11-27","n":25},{"d":"2026-11-28","n":0},{"d":"2026-11-29","n":2},{"d":"2026-11-30","n":13},{"d":"2026-12-01","n":28},{"d":"2026-12-02","n":17},{"d":"2026-12-03","n":27},{"d":"2026-12-04","n":21},{"d":"2026-12-05","n":9},{"d":"2026-12-06","n":24},{"d":"2026-12-07","n":33},{"d":"2026-12-08","n":40},{"d":"2026-12-09","n":24}],"hourly":[2,0,0,0,0,0,0,1,0,0,0,1,1,0,0,12,1,4,2,null,null,null,null,null],"coupons":{"days":[{"day":"2026-11-22","sent":2671,"used":615,"by_day":{"2026-11-22":503,"2026-11-23":97,"2026-11-24":13,"2026-11-25":1,"2026-11-30":1}},{"day":"2026-11-23","sent":5404,"used":1079,"by_day":{"2026-11-23":941,"2026-11-24":103,"2026-11-25":26,"2026-11-26":8,"2026-11-30":1}},{"day":"2026-11-24","sent":5708,"used":1186,"by_day":{"2026-11-24":980,"2026-11-25":153,"2026-11-26":26,"2026-11-27":9,"2026-11-29":1,"2026-11-30":4,"2026-12-01":6,"2026-12-04":1,"2026-12-05":1,"2026-12-06":2,"2026-12-07":3}},{"day":"2026-11-25|retention","sent":221,"used":28,"by_day":{"2026-11-25":25,"2026-11-26":1,"2026-11-27":2}},{"day":"2026-11-29|nurturing","sent":17,"used":5,"by_day":{"2026-11-30":4,"2026-12-03":1}},{"day":"2026-11-30|nurturing","sent":41,"used":10,"by_day":{"2026-12-01":10}},{"day":"2026-12-01|nurturing","sent":73,"used":12,"by_day":{"2026-12-02":11,"2026-12-03":1}},{"day":"2026-12-03|nurturing 12-13","sent":45,"used":13,"by_day":{"2026-12-04":10,"2026-12-05":3}},{"day":"2026-12-05|nurturing","sent":59,"used":19,"by_day":{"2026-12-06":18,"2026-12-07":1}},{"day":"2026-12-06|nurturing","sent":93,"used":33,"by_day":{"2026-12-07":27,"2026-12-08":6}},{"day":"2026-12-07|nurturing","sent":117,"used":37,"by_day":{"2026-12-08":31,"2026-12-09":6}},{"day":"2026-12-08|nurturing","sent":73,"used":17,"by_day":{"2026-12-09":17}}],"other":{"2026-11-22":1,"2026-11-25":141,"2026-11-26":34,"2026-11-27":13,"2026-11-30":2,"2026-12-01":8,"2026-12-02":6,"2026-12-03":25,"2026-12-04":10,"2026-12-05":5,"2026-12-06":4,"2026-12-07":2,"2026-12-08":3,"2026-12-09":1}}};
+const $=i=>document.getElementById(i),F=new Intl.NumberFormat('fa-IR',{maximumFractionDigits:1}),n=v=>F.format(v);
+const fd=s=>String(s).replace(/\d/g,c=>'۰۱۲۳۴۵۶۷۸۹'[c]);
+const JD=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{day:'numeric',month:'long',timeZone:'UTC'});
+function line(pts,opt){
+  const W=560,H=260,L=40,R=16,T=28,B=34,iw=W-L-R,ih=H-T-B;
+  const vals=pts.map(p=>p.v).filter(v=>v!=null),max=Math.max(4,...vals);
+  const step=Math.pow(10,Math.floor(Math.log10(max/4))),nice=Math.ceil(max/4/step)*step,top=nice*4;
+  const pad=pts.length<=14?36:12,X=i=>L+pad+(pts.length<2?(iw-2*pad)/2:(iw-2*pad)*i/(pts.length-1)),Y=v=>T+ih-ih*v/top;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${opt.label}">`;
+  for(let g=0;g<=4;g++){const y=Y(nice*g);s+=`<line class="gl" x1="${L}" x2="${W-R}" y1="${y}" y2="${y}"/><text x="${L-8}" y="${y+4}" text-anchor="end">${n(nice*g)}</text>`}
+  const on=pts.map((p,i)=>[p,i]).filter(([p])=>p.v!=null);
+  if(on.length){
+    const d=on.map(([p,i],j)=>`${j?'L':'M'}${X(i)},${Y(p.v)}`).join('');
+    if(on.length>1)s+=`<path class="ar" d="${d}L${X(on[on.length-1][1])},${Y(0)}L${X(on[0][1])},${Y(0)}Z"/><path class="ln" d="${d}"/>`;
+    const pk=on.reduce((a,b)=>b[0].v>a[0].v?b:a);
+    on.forEach(([p,i])=>{const isPk=p===pk[0]&&p.v>0;
+      s+=`<circle r="${isPk?6:4.5}" cx="${X(i)}" cy="${Y(p.v)}" class="${isPk?'pk':''}"><title>${p.tip}</title></circle>`;
+      if(opt.labelAll||isPk)s+=`<text class="v" x="${X(i)}" y="${Y(p.v)-12}" text-anchor="middle">${n(p.v)}</text>`});
+  }
+  pts.forEach((p,i)=>{if(i%(opt.every||1)===0||(i===pts.length-1&&opt.labelLast))s+=`<text x="${X(i)}" y="${H-10}" text-anchor="middle">${p.x}</text>`});
+  return s+'</svg>';
+}
+function codes(c){
+  if(!c||!c.days||!c.days.length)return;
+  const J=s=>JD.format(new Date(s+'T00:00:00Z'));
+  $('cgrid').innerHTML=c.days.map(o=>{const p=o.sent?o.used/o.sent*100:0;
+    const li=Object.entries(o.by_day).map(([d,v])=>`<li><span>استفاده در ${J(d)}</span><b>${n(v)}</b></li>`).join('');
+    return `<div class="cday"><div class="t">کدهای ارسالی ${J(o.day.split('|')[0])}${o.day.includes('|')?' ('+o.day.split('|')[1]+')':''}</div><div class="big">${n(o.used)} <small>از ${n(o.sent)} کد (${n(p)}٪)</small></div><div class="cbar"><i style="width:${p}%"></i></div><ul>${li}</ul></div>`}).join('');
+  const ot=Object.entries(c.other||{}).filter(([,v])=>v>0);
+  $('cnote').textContent=ot.length?`کدهای استفاده‌شده که در فایل‌های ارسالی نیستند: `+ot.map(([d,v])=>`${n(v)} کد در ${J(d)}`).join('، ')+'. فایل کدهای آن روز هنوز اضافه نشده است.':'';
+}
+(function(){
+  if(!D){$('foot').textContent='داده‌ای نیست';return}
+  const free=Math.max(0,D.stock-D.reserved),tot=D.sold+D.stock,p=tot?D.sold/tot*100:0;
+  $('sold').textContent=n(D.sold);
+  $('stock').textContent=n(free);
+  $('fill').style.width=p+'%';$('pct').textContent=`${n(p)}٪ از موجودی فروش رفت`;$('total').textContent=`کل: ${n(tot)} عدد`;
+  const days=D.daily.map(x=>{const lab=JD.format(new Date(x.d+'T00:00:00Z'));return{x:lab,v:x.n,tip:`${lab}: ${n(x.n)} فروش`}});
+  $('daily').innerHTML=line(days,{label:'فروش روزانه',labelAll:days.length<=14,every:Math.max(1,Math.ceil(days.length/8)),labelLast:true});
+  const hrs=D.hourly.map((v,h)=>({x:fd(h),v,tip:`ساعت ${fd(h)} تا ${fd(h+1)}: ${n(v||0)} فروش`}));
+  $('hourly').innerHTML=line(hrs,{label:'فروش ساعتی امروز',every:3});
+  $('htitle').textContent=`فروش ساعتی امروز، ${JD.format(new Date(D.at.slice(0,10)+'T00:00:00Z'))}`;
+  const hv=D.hourly.map((v,h)=>[v||0,h]).filter(x=>x[0]>0);
+  if(hv.length){const [v,h]=hv.reduce((a,b)=>b[0]>a[0]?b:a);$('hsub').textContent=`پرفروش‌ترین ساعت: ${fd(h)} تا ${fd(h+1)} با ${n(v)} فروش`}
+  else $('hsub').textContent='امروز هنوز فروشی ثبت نشده';
+  codes(D.coupons);
+  const at=Date.parse(D.at.replace(' ','T')+'+03:30'),age=(Date.now()-at)/60000,time=fd(D.at.slice(11,16));
+  $('stampt').textContent=`به‌روزرسانی ساعت ${time}`;
+  if(age>45){$('stamp').classList.add('old');$('foot').textContent=`این عددها مربوط به ساعت ${time} هستند و ممکن است از آن موقع تغییر کرده باشند.`}
+  else $('foot').textContent=`عددها هر چند دقیقه یک بار تازه می‌شوند. آخرین بار: ساعت ${time}`;
+})();
+</script>
+
+</body></html>
